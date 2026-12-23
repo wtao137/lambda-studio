@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="108" fill="#A31F34"/>
+  <rect x="28" y="28" width="456" height="456" rx="84" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="6"/>
+  <!-- Geometric Lambda (λ) mark -->
+  <path
+    d="M168 122 C196 122 214 134 228 166 L342 390 L292 390 L248 294 L182 390 L132 390 L226 250 L194 184 C185 166 176 160 158 160 L144 160 L144 122 Z"
+    fill="#F9FAFB"
+  />
+  <!-- Subtle horizontal serif accent bar -->
+  <rect x="292" y="366" width="66" height="24" rx="4" fill="#F9FAFB"/>
+</svg>

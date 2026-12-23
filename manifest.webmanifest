@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "Lambda Studio — SICP Scheme Workbench",
+  "short_name": "LambdaStudio",
+  "description": "Offline-capable SICP Scheme workbench with a Web Worker interpreter, Lisp editor, live REPL, all 23 textbook sections, 356 exercises, and visual labs.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F9FAFB",
+  "theme_color": "#A31F34",
+  "categories": ["education", "developer tools", "books"],
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
